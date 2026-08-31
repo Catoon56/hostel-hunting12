@@ -1,0 +1,25 @@
+# Hostel Hunting Arusha — Robots.txt
+# Search Engine Crawling & Indexing Directives
+
+User-agent: *
+Allow: /
+Allow: /index.php?page=home
+Allow: /index.php?page=hostel_detail
+Allow: /index.php?page=login
+Allow: /index.php?page=register
+Allow: /assets/
+
+# Block Private Dashboards and Storage Files
+Disallow: /index.php?page=admin_*
+Disallow: /index.php?page=vendor_*
+Disallow: /index.php?page=student_*
+Disallow: /index.php?page=booking_*
+Disallow: /index.php?page=receipt*
+Disallow: /index.php?page=contract*
+Disallow: /storage/
+Disallow: /config/
+Disallow: /includes/
+
+# Sitemap Location
+Sitemap: http://localhost/Hostell-room-Hunting-main/sitemap.xml
+Sitemap: http://localhost/Hostell-room-Hunting-main/sitemap.php
